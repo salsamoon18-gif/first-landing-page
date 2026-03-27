@@ -1,0 +1,107 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    color: white;
+}
+
+/* Hero Section  */
+.hero {
+    height: 100vh;
+    background: url(/image/susan-q-yin-2JIvboGLeho-unsplash.jpg)
+        center/cover no-repeat;
+    posistion: relative;
+}
+
+/* Dark Overlay  */
+.hero::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    top: 0;
+    left: 0;
+}
+
+/* Navbar */
+.navbar {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    padding: 20px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 2;
+}
+
+.logo{
+    font-size: 24px;
+    font-weight: bold;
+    color: #d4a017; /*gold */
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #d4a017;
+    font-weight: 500;
+    transition: 0.3s;
+}
+    
+.nav-links a:hover {
+    color: white;
+}
+
+/* Hero Content  */
+.hero-content {
+    position: relative;
+    z-index: 2;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-content h1 {
+    font-size: 70px;
+    color: #d4a017;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 20px;
+    line-height: 1.6;
+    color: #ddd;
+}
+
+/* CTA Button  */
+.cta {
+    position: fixed;
+    right: 40px;
+    bottom: 40px;
+    z-index: 2;
+    background: #25d366;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.cta:hover {
+    background: #1ebe5d;
+}
